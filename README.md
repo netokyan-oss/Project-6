@@ -20,6 +20,7 @@ The movie collection is stored in a corpus that identifies the most related film
 The recommender runs the recommendation software and manages user input.
 
 ##How to run
+
 Open the project folder in Visual Studio Code.
 
 Open the terminal.
