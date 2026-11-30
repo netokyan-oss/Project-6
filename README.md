@@ -1,8 +1,13 @@
 Course: CSC2820 – Data Structures
+
 Project: Programming Project 6
+
 Language: Java
+
 Professor: Wendy-Minton
+
 Student: Kyan Abreu Rezende Neto 
+
 ## Summary of the Project
 This project is a streamlined approach for recommending movies. Users may input the title of a film and get a list of related films based on summary descriptions.
 
