@@ -14,12 +14,12 @@ This project is a streamlined approach for recommending movies. Users may input 
 The software compares movie descriptions and finds the most related films using cosine similarity and a Bag of Words model.
 
 ## Principal Elements
-A hash table with automatic resizing is used to store words and their frequencies in a linked dictionary.
+A hash table with automatic resizing stores words and their frequencies in a linked dictionary.
 WordBag computes cosine similarity, counts word frequencies, and reads movie synopses.
 The movie collection is stored in a corpus that identifies the most related films.
-The recommendation software is run by the recommender, which also manages user input.
-How to Run
+The recommender runs the recommendation software and manages user input.
 
+##How to run
 Open the project folder in Visual Studio Code.
 
 Open the terminal.
@@ -37,10 +37,10 @@ Enter index.txt when prompted.
 
 Enter a movie title to receive recommendations.
 
-Dataset
+##Dataset
 
 The project includes a smaller movie dataset for testing. The index.txt file contains the movie information used by the recommender system.
 
-Project Requirements
+##Project Requirements
 
 This project implements the main requirements from Phases I, II, and III of Programming Project 6.
